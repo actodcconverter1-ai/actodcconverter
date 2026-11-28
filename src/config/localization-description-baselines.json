@@ -5,5 +5,11 @@
   "/blog/power-supply-stages-explained/": "Follow the five stages of a linear AC to DC supply: transformation, rectification, smoothing, regulation and load. Includes a block diagram.",
   "/blog/rectifier-average-vs-rms-output/": "Why are DC average and RMS different? Compare half-wave and full-wave outputs, calculate RMS ripple factor and follow a 12 V example.",
   "/blog/rectifier-ripple-frequency/": "Calculate rectifier ripple frequency: f for half-wave, 2f for full-wave bridge, and 6f for 3-phase. Clear formula derivation with 50 Hz & 60 Hz examples.",
-  "/blog/rms-peak-average-voltage/": "Convert sine-wave RMS, peak and peak-to-peak voltage with formulas and a 12 V example. See why rectified average voltage differs from RMS."
+  "/blog/rms-peak-average-voltage/": "Convert sine-wave RMS, peak and peak-to-peak voltage with formulas and a 12 V example. See why rectified average voltage differs from RMS.",
+  "/blog/full-wave-bridge-rectifier-explained/": "Learn how a full-wave bridge rectifier works with 4 diodes. Trace alternating conduction paths, calculate average & peak output with 12 V worked examples.",
+  "/blog/diode-forward-voltage-drop/": "Learn why a bridge uses two assumed diode drops, why 0.7 V is only an illustrative default, and how to read a fixed-drop estimate alongside device data.",
+  "/blog/smoothing-capacitor-calculation/": "Calculate a full-wave bridge smoothing capacitance estimate using load current, input frequency, and allowed ripple, with worked examples and limits.",
+  "/blog/linear-vs-switching-power-supplies/": "Compare linear and switching AC to DC supplies using clear system boundaries, dropout checks, heat calculations, ripple, noise, and load requirements.",
+  "/blog/transformer-rms-voltage-and-rectifiers/": "Understand transformer secondary RMS voltage, sine peaks, no-load versus loaded readings, and why voltage alone cannot determine rectifier current capacity.",
+  "/blog/choosing-ac-to-dc-power-supply/": "Choose an AC to DC supply by matching voltage, continuous and peak current, input range, derating, isolation, and protection to your equipment."
 }

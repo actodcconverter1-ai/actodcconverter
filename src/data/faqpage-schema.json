@@ -13,7 +13,7 @@
       "name": "What is an AC to DC converter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A circuit or power-supply assembly that accepts alternating current and provides a DC output. A rectifier establishes one-way current; filtering, regulation, isolation and protection may be additional stages."
+        "text": "A circuit or power-supply assembly that takes in alternating current and delivers direct current. The rectifier is what forces current to flow in one direction; filtering, regulation, isolation and protection are separate stages that may or may not be present."
       }
     },
     {
@@ -21,7 +21,7 @@
       "name": "How do you convert AC voltage to DC?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Select a suitable rectifier, account for its conducting diode path and output waveform, then consider filtering and regulation for the load. Use a correctly rated isolated supply for practical mains-powered equipment."
+        "text": "Start with a rectifier matched to the source, work out the conducting diode path and the shape of the output waveform, then add filtering and regulation to suit the load. For anything powered from the mains, use a properly rated, isolated supply — never improvise with exposed mains wiring."
       }
     },
     {
@@ -29,7 +29,7 @@
       "name": "What is the difference between a rectifier and a complete converter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A rectifier can produce pulsating DC. A complete regulated converter may also provide isolation, energy storage, voltage or current control and protection. The words are sometimes used loosely; inspect the actual stages."
+        "text": "A rectifier on its own only makes pulsating DC. A complete regulated converter can also add isolation, energy storage, voltage or current control and protection. People use the two words loosely, so check which stages a product actually contains."
       }
     },
     {
@@ -37,7 +37,7 @@
       "name": "Which rectifier is best?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "There is no universal best topology. Source winding, load power, available headroom, ripple, isolation and thermal constraints determine the choice. A bridge is common for single-phase supplies but is not loss-free."
+        "text": "There is no single best choice — it depends on the source winding, the load power, how much voltage headroom you have, how much ripple you can tolerate, isolation and heat. A bridge rectifier is the usual choice for single-phase supplies, but it still loses voltage across two diodes."
       }
     },
     {
@@ -45,7 +45,7 @@
       "name": "How do I calculate DC output voltage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First decide whether you need an unfiltered waveform average, a filtered estimate or a regulated setpoint. RMS, peak, average and ripple valley answer different questions. The calculator separates these models."
+        "text": "Decide first which number you actually need: the unfiltered waveform average, a filtered estimate, or a regulated setpoint. RMS, peak, average and ripple valley are different quantities that answer different questions, and the calculator keeps those models separate."
       }
     },
     {
@@ -53,7 +53,7 @@
       "name": "How do you convert 220 V AC to 12 V DC?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use an appropriately rated, isolated AC-to-DC supply specified for the input and load. Rectifying 220 V RMS directly produces a crest near 311 V before losses, not 12 V. This site does not provide exposed-mains construction instructions."
+        "text": "Use an isolated AC-to-DC supply rated for that input voltage and your load. Rectifying 220 V RMS on its own gives a crest of about 311 V before any losses — not 12 V. This site does not publish instructions for building anything connected to exposed mains."
       }
     },
     {
@@ -61,7 +61,7 @@
       "name": "What does the filter capacitor do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It supplies load current between charging peaks, reducing voltage variation. A heavier load or smaller capacitance generally increases ripple. It does not create regulated voltage or guarantee a safe output."
+        "text": "It carries the load current between charging peaks, so the output voltage varies less. A heavier load or a smaller capacitor means more ripple. It does not regulate the voltage or make the output safe by itself."
       }
     },
     {
@@ -69,7 +69,7 @@
       "name": "What is ripple voltage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Residual variation around the DC component. Peak-to-peak ripple is highest minus lowest voltage; RMS ripple factor is AC-component RMS divided by average DC. These are different measures."
+        "text": "The leftover variation riding on top of the DC level. Peak-to-peak ripple is the difference between the highest and lowest output voltage; ripple factor is the RMS of the AC component divided by the average DC. They measure different things, so do not mix them up."
       }
     },
     {
@@ -77,7 +77,7 @@
       "name": "How do half-wave and full-wave rectification differ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Half-wave uses one half-cycle and has pulse frequency f. Full-wave uses both halves and has pulse frequency 2f for a single-phase sine input. Their complete-cycle averages and filter discharge intervals differ."
+        "text": "Half-wave uses one half-cycle, so its pulses repeat at the input frequency f. Full-wave uses both half-cycles, so pulses repeat at 2f for a single-phase sine input. That changes the complete-cycle average and how long the filter capacitor has to discharge between peaks."
       }
     },
     {
@@ -85,7 +85,7 @@
       "name": "What affects output voltage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Input waveform and RMS convention, rectifier topology, diode loss, source impedance, filter size, load, line variation and regulator behavior. A voltage label alone does not establish available current."
+        "text": "The input waveform and which RMS convention applies, the rectifier topology, diode losses, source impedance, filter size, load, mains variation and regulator behaviour. A voltage printed on a label says nothing about how much current is available."
       }
     },
     {
@@ -93,7 +93,7 @@
       "name": "How are RMS and peak voltage related?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For a sine wave, Vpeak = √2 Vrms. This relationship does not apply unchanged to square waves or arbitrary distorted signals. Peak-to-peak sine voltage is twice its peak amplitude."
+        "text": "For a sine wave, Vpeak = √2 × Vrms. That shortcut only holds for a sine wave — it does not carry over to square waves or distorted waveforms. Peak-to-peak voltage for a sine is twice the peak."
       }
     },
     {
@@ -101,7 +101,7 @@
       "name": "How efficient is AC-to-DC conversion?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the complete architecture and operating point. Measure real input watts and output watts for whole-supply efficiency. A diode-loss estimate or regulator-stage efficiency is not the same quantity."
+        "text": "It depends on the whole design and the operating point. Whole-supply efficiency means measuring real watts in against real watts out. A diode-loss estimate or a regulator-stage figure is a different, narrower number."
       }
     }
   ]

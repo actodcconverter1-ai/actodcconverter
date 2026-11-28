@@ -22,93 +22,94 @@ metaDescription: "Choose the right AC to DC formula: ideal full-wave and
 status: published
 ---
 
-For an ideal unfiltered sine-wave rectifier, average DC output is `2√2 Vrms/π` for full-wave and `√2 Vrms/π` for half-wave. A capacitor-filtered bridge uses a different estimate: available peak minus half the discharge ripple. There is no universal AC-to-DC multiplier; select the circuit and output quantity first.
+There is no universal AC-to-DC multiplier. For an ideal unfiltered sine-wave rectifier, average DC output is `2√2 Vrms/π` for full-wave — about 0.90 times RMS — and `√2 Vrms/π` for half-wave, about 0.45 times RMS. A capacitor-filtered bridge uses a different estimate: available peak minus half the discharge ripple. Select the circuit and the output quantity first, then pick the formula that belongs to them.
 
-This guide selects between three reference cases: an ideal unfiltered full-wave rectifier, an ideal unfiltered half-wave rectifier, and a capacitor-filtered bridge. Each starts with sinusoidal, single-phase RMS voltage at the rectifier input. The [calculator methodology](/ac-to-dc-calculator/#methodology) also covers nonzero diode-drop clipping, resistance loads and a separate regulator stage; those additional models should not silently inherit an ideal multiplier.
+This guide compares three reference cases — ideal unfiltered full-wave, ideal unfiltered half-wave, and capacitor-filtered bridge — each starting with sinusoidal single-phase RMS voltage at the rectifier input. The [calculator methodology](/ac-to-dc-calculator/#methodology) also covers nonzero diode-drop clipping, resistance loads, and a separate regulator stage; those models should not silently inherit an ideal multiplier. Try the numbers in the [AC to DC calculator](/ac-to-dc-calculator/) as you read.
 
 ## Choose the formula by circuit and output quantity
 
-| Question | Relationship | Required scope |
-|---|---|---|
-| What is the sine crest? | Vpk = √2 Vrms | Sinusoidal AC, measured at the rectifier input |
-| What is the full-wave mean? | Vavg = 2Vpk/π | No capacitor, ideal zero-drop diodes, complete-cycle average |
-| What is the half-wave mean? | Vavg = Vpk/π | One half-cycle blocked, zero-drop diode, average includes the blocked interval |
-| What crest can charge a bridge capacitor? | Vtop ≈ max(0, Vpk − 2Vf) | Two conducting drops; not the loaded average |
-| How much current-load ripple? | ΔVpp ≈ I/(2fC) | Bridge, small approximately linear discharge, constant current |
-| What are filtered mean and valley? | Vavg ≈ Vtop − ΔVpp/2; Vvalley ≈ Vtop − ΔVpp | Same current-load approximation; not regulation |
+Start with the question, not the number. Sine crest: Vpk = √2 × Vrms. Full-wave mean: Vavg = 2Vpk/π — no capacitor, ideal zero-drop diodes, complete-cycle average. Half-wave mean: Vavg = Vpk/π — one half-cycle blocked, zero diode drop, average includes the blocked interval.
 
-Use mode B with a bridge and constant-current load for the filtered rows. To reproduce either ideal average in mode A, set forward drop to zero and choose the corresponding topology. A nonzero drop changes the conducting interval, so it needs the calculator's clipped-sine calculation. A downstream regulator needs its own input-valley and device-headroom checks.
+For a filtered bridge the questions change. Crest that can charge the capacitor: Vtop ≈ max(0, Vpk − 2Vf), two conducting drops — not the loaded average. Current-load ripple: ΔVpp ≈ I/(2fC), for a bridge with small, approximately linear discharge under constant current. Filtered mean and valley: Vavg ≈ Vtop − ΔVpp/2 and Vvalley ≈ Vtop − ΔVpp — not regulation.
+
+Use mode B with a bridge and constant-current load for the filtered rows; for either ideal average in mode A, set forward drop to zero and choose the corresponding topology.
 
 ## Start with sinusoidal RMS input
 
-For a sine wave, write the instantaneous input as v = Vm sin θ, where Vm is its positive peak. The mean square of sin θ over a complete cycle is one half. Taking the square root gives Vrms = Vm/√2, or equivalently Vm = √2 × Vrms.
+Write a sine input as v = Vm sin θ, where Vm is its positive peak. The mean square of sin θ over a complete cycle is one half, so Vrms = Vm/√2, or Vm = √2 × Vrms. That relationship is the foundation every formula on this page stands on.
 
-For an input of 12 V RMS, the sine peak is approximately 16.9706 V. That is an input waveform property. It is not automatically the average output of a rectifier, and it does not include diode loss. If the input is a square wave, a distorted waveform, or a peak reading entered as though it were RMS, the calculation has started with the wrong model.
-
-The input location also matters. If a rectifier is connected to a transformer secondary, use the sinusoidal RMS voltage at that secondary under the relevant condition. A primary voltage or an unrelated label elsewhere in the circuit is not interchangeable with the rectifier input.
+For 12 V RMS input, the sine peak is approximately 16.9706 V — an input waveform property, not a rectifier's average output, and not including diode loss. If the input is a square wave, a distorted waveform, or a peak reading entered as though it were RMS, the calculation has started with the wrong model.
 
 ## Ideal full-wave average: about 0.9 times RMS
 
-An ideal full-wave rectifier changes the negative half of the input sine into positive output. Its voltage is Vm|sin θ|. To obtain the average, integrate that waveform over one complete cycle and divide by the cycle length. The area under the absolute sine over 0 to 2π is four, giving Vavg = 2Vm/π.
+An ideal full-wave rectifier changes the negative half of the input sine into positive output, giving Vm|sin θ|. Integrate that waveform over one complete cycle and divide by the cycle length: the area under the absolute sine over 0 to 2π is four, giving Vavg = 2Vm/π.
 
-Substituting Vm = √2 Vrms gives Vavg = 2√2 Vrms/π, approximately 0.900316 Vrms. A 12 V RMS input therefore has an ideal full-wave average of about 10.8038 V. The [full-wave rectifier calculator](/full-wave-rectifier-calculator/) uses this complete-cycle average.
+Substituting Vm = √2 × Vrms gives Vavg = 2√2 × Vrms/π, approximately 0.900316 × Vrms, so a 12 V RMS input has an ideal full-wave average of about 10.8038 V. The [full-wave rectifier calculator](/full-wave-rectifier-calculator/) uses this complete-cycle average.
 
-The output is still pulsating. Its peak is approximately 16.9706 V and its valley is zero. Calling the average “DC” describes the nonzero mean component; it does not mean the waveform is flat. This ideal model assumes zero diode drop, no smoothing capacitor, and a resistive load. It is a useful analytical reference, not a prediction of every bridge circuit.
+The output is still pulsating: peak approximately 16.9706 V, valley zero. Calling the average "DC" describes the nonzero mean component, not a flat waveform. This ideal model assumes zero diode drop, no smoothing capacitor, and a resistive load — a useful analytical reference, and the number people most often quote when they say "12 V AC gives about 11 V DC" without naming the circuit.
 
 ## Ideal half-wave average: about 0.45 times RMS
 
-An ideal half-wave rectifier passes one half-cycle and blocks the other. Its complete-cycle average must include the interval during which the output is zero. Integrating the positive half-sine and dividing by the entire 2π cycle gives Vavg = Vm/π.
+An ideal half-wave rectifier passes one half-cycle and blocks the other, and its complete-cycle average must include the interval during which the output is zero. Integrating the positive half-sine and dividing by the entire 2π cycle gives Vavg = Vm/π.
 
-For sinusoidal RMS input this becomes Vavg = √2 Vrms/π, approximately 0.450158 Vrms. With 12 V RMS input, the ideal average is about 5.4019 V. Its peak remains 16.9706 V because the surviving crest has not changed; there are simply fewer contributing parts of the cycle.
+For sinusoidal RMS input this becomes Vavg = √2 × Vrms/π, approximately 0.450158 × Vrms, so with 12 V RMS input the ideal average is about 5.4019 V. Its peak remains 16.9706 V because the surviving crest has not changed; there are simply fewer contributing parts of the cycle.
 
-The [half-wave calculator](/half-wave-rectifier-calculator/) reports the complete-cycle average rather than the average of only the conducting half. Confusing those averaging intervals introduces a factor-of-two error. These ideal full-wave and half-wave multipliers agree with the rounded resistive-load factors in [Hammond Manufacturing's rectifier design guide](https://www.hammfg.com/electronics/transformers/rectifier), which also distinguishes rectifier and filter arrangements.
+The [half-wave calculator](/half-wave-rectifier-calculator/) reports the complete-cycle average rather than the average of only the conducting half; confusing those intervals introduces a factor-of-two error — the most expensive single mistake in rectifier arithmetic. These multipliers agree with the rounded resistive-load factors in [Hammond Manufacturing's rectifier design guide](https://www.hammfg.com/electronics/transformers/rectifier).
 
 ## A capacitor-filtered bridge is a different model
 
-A smoothing capacitor changes the shape of the output by storing charge near rectified crests and supplying the load between them. Its average is consequently closer to the available crest than the unfiltered full-wave average, provided the ripple remains small and the charging source behaves approximately as assumed.
+A smoothing capacitor stores charge near rectified crests and supplies the load between them, so its average sits closer to the available crest than the unfiltered full-wave average, provided ripple remains small and the charging source behaves approximately as assumed.
 
-The calculator first estimates the available top voltage as Vtop ≈ max(0, √2 Vrms − 2Vf). Vf is the assumed forward drop of one conducting diode. A bridge current path contains two such drops. The default 0.7 V is an illustrative input, not a universal property of silicon diodes.
+The calculator first estimates the available top voltage as Vtop ≈ max(0, √2 × Vrms − 2Vf), where Vf is the assumed forward drop of one conducting diode and a bridge path contains two such drops. The default 0.7 V is an illustrative input, not a universal property of silicon diodes — real drops vary with current, temperature, and device.
 
-At 12 V RMS and 0.7 V per diode, the estimated top is 16.9706 − 1.4 = 15.5706 V. That still is not the loaded average. Load current removes charge between crests, causing a voltage decline that must be estimated separately. A zero-load calculation is only a limiting case because leakage and other losses are outside this model.
+At 12 V RMS and 0.7 V per diode, the estimated top is 16.9706 − 1.4 = 15.5706 V — still not the loaded average, since load current removes charge between crests. A zero-load calculation is only a limiting case, because leakage and other losses sit outside this model.
 
 ## Derive ripple from charge balance
 
-For approximately constant load current I, charge removed over a time interval Δt is IΔt. For capacitance C, the corresponding voltage change is ΔV = IΔt/C. In a full-wave bridge, charging opportunities occur twice per AC input cycle. Taking the approximate discharge interval as 1/(2f) gives ΔVpp ≈ I/(2fC).
+For approximately constant load current I, the charge removed over a time interval Δt is IΔt, and for capacitance C the corresponding voltage change is ΔV = IΔt/C. In a full-wave bridge, charging opportunities occur twice per AC input cycle, so taking the approximate discharge interval as 1/(2f) gives ΔVpp ≈ I/(2fC).
 
-Here f is the AC input frequency in hertz, C is in farads, and I is in amperes. Entered microfarads must be multiplied by 10⁻⁶. [Texas Instruments TIDUB95, section 3.1](https://www.ti.com/lit/ug/tidub95/tidub95.pdf), describes the capacitance and charge relationship and identifies the doubled ripple frequency of a full bridge.
+Here f is the AC input frequency in hertz, C is in farads, and I is in amperes; entered microfarads must be multiplied by 10⁻⁶ — a 1,000 µF capacitor is 0.001 F, and entering 1,000 as farads would understate ripple by a factor of a million. [Texas Instruments TIDUB95, section 3.1](https://www.ti.com/lit/ug/tidub95/tidub95.pdf) describes the capacitance and charge relationship and identifies the doubled ripple frequency of a full bridge.
 
-Assuming an approximately linear discharge, its midpoint estimates the average: Vavg ≈ Vtop − ΔVpp/2. The estimated valley is Vvalley ≈ Vtop − ΔVpp. These are deliberately simplified relationships. Charging does not occupy zero time in a real circuit, and a real load may not draw constant current.
+Assuming an approximately linear discharge, its midpoint estimates the average: Vavg ≈ Vtop − ΔVpp/2, and the valley is Vvalley ≈ Vtop − ΔVpp. These are deliberately simplified — charging takes time in a real circuit, and a real load may not draw constant current — but within the small-ripple scope, the linear approximation is the model.
 
 ## Work through the complete 12 V example
 
-Take 12 V RMS, 50 Hz input, a filtered bridge, 0.7 V per diode, 0.1 A load, and 1,000 µF. Convert capacitance first: 1,000 µF = 0.001 F. The available top is approximately 15.5706 V.
+Take 12 V RMS, 50 Hz input, a filtered bridge, 0.7 V per diode, 0.1 A load, and 1,000 µF. Convert capacitance first — 1,000 µF = 0.001 F — and the available top is approximately 15.5706 V.
 
-Ripple is 0.1 ÷ (2 × 50 × 0.001), which equals 1 V peak-to-peak. The average estimate is then 15.5706 − 0.5 = 15.0706 V. The estimated valley is 15.5706 − 1 = 14.5706 V, and ripple frequency is 100 Hz.
+Ripple is 0.1 ÷ (2 × 50 × 0.001), which equals 1 V peak-to-peak; the average estimate is then 15.5706 − 0.5 = 15.0706 V, the estimated valley is 15.5706 − 1 = 14.5706 V, and ripple frequency is 100 Hz.
 
-Those four values answer different questions. The average summarizes the simplified waveform's mean, the valley describes its lowest estimated point, the peak gives its available top, and ripple describes the difference between top and bottom. None establishes available output current, thermal suitability, or a regulated output specification. A result should include its assumptions rather than being copied as a bare “15 V supply” label.
+Those four values answer different questions: the average summarises the waveform's mean, the valley its lowest point, the peak its available top, and ripple the difference between top and bottom. None establishes available output current, thermal suitability, or a regulated output specification — include the assumptions rather than copying a bare "15 V supply" label.
 
 ## Understand the approximation guardrail
 
-This site's filtered model rejects cases where estimated ripple exceeds 20% of the available top voltage. That threshold is a product guardrail chosen to keep large-ripple cases outside a small-ripple approximation. It is not a universal circuit design limit, a component rating, or a promise that every accepted result has a specified error.
+This site's filtered model rejects cases where estimated ripple exceeds 20% of the available top voltage — a product guardrail for the small-ripple approximation, not a universal design limit, a component rating, or a promise about accepted results' error.
 
-If the calculation is rejected, inspect which assumption has become unsuitable. A larger capacitor, lower modeled current, or different operating condition may reduce the estimated ripple, but simply obtaining an accepted number does not validate a circuit. A fuller simulation may be required to represent source impedance, charging pulses, variable load behavior, and diode characteristics.
+If the calculation is rejected, inspect which assumption has become unsuitable: a larger capacitor, lower modelled current, or different operating condition may reduce the estimated ripple, but an accepted number alone does not validate a circuit. A fuller simulation may be needed for source impedance, charging pulses, variable load behaviour, and diode characteristics.
 
-The model also rejects positive load current when the available sine crest cannot overcome the assumed pair of diode drops. Returning a plausible-looking negative supply voltage would hide the failed assumption. Zero input with zero load can return zero as a mathematical boundary case without implying a real supply's operating capability.
+The model also rejects positive load current when the sine crest cannot overcome the assumed pair of diode drops, and zero input with zero load can return zero as a mathematical boundary case — neither implies a real supply's operating capability.
 
 ## Avoid common formula substitutions
 
-Do not subtract two fixed diode drops from the ideal full-wave average and assume this exactly models a real bridge. Diodes stop conducting near zero crossings, so the conduction interval changes. A constant subtraction from the entire average is a different approximation and needs its own derivation.
+Do not subtract two fixed diode drops from the ideal full-wave average and assume this exactly models a real bridge: diodes stop conducting near zero crossings, so the conduction interval changes.
 
-Do not apply the ideal full-wave multiplier to a capacitor-filtered result. Do not use peak-to-peak input voltage as though it were RMS. Do not interpret the same formula as a regulated adapter, inverter, three-phase converter, or switching power supply model. Similar product names do not make their mathematical assumptions equivalent.
+Do not apply the ideal full-wave multiplier to a capacitor-filtered result, use peak-to-peak input voltage as though it were RMS, or interpret the same formula as a regulated adapter, inverter, three-phase converter, or switching supply. Similar product names do not make their mathematical assumptions equivalent.
 
-For reproducibility, record RMS voltage, input frequency, topology, diode assumption and active load/filter settings. The [worked examples](/blog/ac-to-dc-calculator-worked-examples/) demonstrate complete input-to-output checks. A result named only “DC voltage” is not sufficiently defined.
+For reproducibility, record RMS voltage, frequency, topology, diode assumption, and load and filter settings. The [worked examples](/blog/ac-to-dc-calculator-worked-examples/) demonstrate complete input-to-output checks; a result named only "DC voltage" is not sufficiently defined.
 
 ## Check a result without repeating the same mistake
 
-Use a check that is independent of the calculator entry sequence. For an ideal full-wave result, multiply the reported average by π/2 to recover the assumed sine peak, then divide by √2 to recover the input RMS value. For the ideal half-wave average, multiply by π before performing the RMS conversion. This tests whether the averaging convention and the entered waveform description agree.
+Check independently of the calculator entry sequence: for an ideal full-wave result, multiply the reported average by π/2 to recover the assumed sine peak, then divide by √2 to recover the input RMS; for half-wave, multiply by π first.
 
-For the filtered example, add half the reported ripple to the reported average. That should recover the modeled top voltage. Subtract the entire ripple from that top to recover the reported valley. Then add the assumed pair of diode drops and divide by √2 to check the input RMS value. Minor last-digit differences can result from display rounding.
+For the filtered example, add half the reported ripple to the reported average to recover the modelled top, subtract the full ripple to recover the valley, then add the diode drops and divide by √2 to check the input RMS. 
 
-These consistency checks cannot prove that the model matches a physical circuit. They can, however, expose a unit error, the wrong model selection, or a confusion between average and peak before a result is passed to another calculation.
+These checks cannot prove the model matches a physical circuit, but they can expose a unit error, the wrong model selection, or a confusion between average and peak.
 
-For a resistance load, current falls as capacitor voltage falls, so an exponential RC model is appropriate within the stated approximation. Do not substitute a single guessed current into the constant-current equation without explaining that choice. Use the calculator's resistance setting and compare its assumptions with the [capacitor ripple guide](/blog/capacitor-ripple-explained/). A satisfactory arithmetic check still cannot establish component ratings or electrical safety.
+For a resistance load, current falls as capacitor voltage falls, so use the calculator's resistance setting and the [capacitor ripple guide](/blog/capacitor-ripple-explained/) rather than a guessed current.
+
+## Frequently asked questions
+
+<details data-schema-faq><summary>Which AC to DC formula should I use?</summary><p>Match the formula to the circuit. Ideal full-wave without a capacitor: Vavg = 2√2 Vrms/π, about 0.90 times RMS. Ideal half-wave: Vavg = √2 Vrms/π, about 0.45 times RMS. Capacitor-filtered bridge: top as √2 Vrms minus two diode drops, then subtract half the ripple I/(2fC). A 12 V RMS input gives about 10.8038 V, 5.4019 V, or 15.0706 V by model.</p></details>
+
+<details data-schema-faq><summary>Why is the filtered bridge result higher than the ideal full-wave average?</summary><p>Because the capacitor holds the output near the crest instead of letting it fall to zero each half-cycle. The ideal full-wave average of 10.8038 V describes a pulsating waveform with a zero valley; the filtered estimate of 15.0706 V describes a reservoir waveform whose valley is 14.5706 V at 0.1 A and 1,000 µF.</p></details>
+
+<details data-schema-faq><summary>Can I just subtract the diode drops from the ideal average?</summary><p>No. Subtracting two fixed drops from the ideal full-wave average is a different approximation with no derivation behind it, because diodes stop conducting near zero crossings. The correct filtered route subtracts the drops from the peak to get the available top, then accounts for ripple separately.</p></details>

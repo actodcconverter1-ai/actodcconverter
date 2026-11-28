@@ -4,7 +4,7 @@
   "/blog/bridge-rectifier-diode-losses/": "Why does a bridge rectifier lose two diode drops? Trace the current path, estimate voltage loss and learn where the constant-Vf model stops being useful.",
   "/blog/capacitor-esr-and-ripple-current/": "Separate capacitor voltage ripple, ESR loss and RMS ripple-current ratings. Use heating examples to understand what a simple rectifier model can estimate.",
   "/blog/limits-of-simple-ac-to-dc-calculators/": "Understand AC to DC calculator assumptions, the 20% ripple guardrail and circuit effects excluded from the filtered bridge model.",
-  "/blog/transformer-rms-voltage-and-rectifiers/": "Understand transformer RMS voltage, sine peaks and loaded readings. Learn why voltage alone does not establish current capacity.",
+  "/blog/transformer-rms-voltage-and-rectifiers/": "12 V RMS is a 16.97 V sine peak; 10% regulation makes the no-load peak 18.67 V. Learn why the secondary condition belongs in the rectifier calculation.",
   "/blog/why-ac-to-dc-output-voltage-varies/": "See how input voltage, diode drop, load, frequency and capacitance affect a filtered rectifier estimate and real circuit output.",
   "/about/": "Learn about AC to DC Converter, its educational purpose, publishing standards, reference sources and software validation.",
   "/hi/ac-to-dc-calculator/": "RMS इनपुट से DC आउटपुट का अनुमान लगाएँ। रेक्टिफायर, डायोड ड्रॉप, लोड और कैपेसिटर रिपल को उदाहरणों के साथ समझें।",
@@ -400,7 +400,7 @@
   "/sv/blog/rectifier-average-vs-rms-output/": "Jämför genomsnittlig utgångsspänning och RMS för full- och halva-vågsmynreksigerare. Använd en 12 V RMS tabell och skilja DC genomsnitt från RMS ripple.",
   "/sv/blog/rectifier-ripple-frequency/": "Använd ripplefrekvens f för halvvågen och 2f för enfas full vågrektörer. Jämför 50/60 Hz exempel och undvik att räkna faktorn två gånger.",
   "/blog/rms-peak-average-voltage/": "Vpk = √2 × Vrms: 12 V RMS is 16.97 V peak and 33.94 V peak-to-peak. Convert RMS, peak and average — and see why rectified average differs from RMS.",
-  "/blog/full-wave-bridge-rectifier-explained/": "Learn how a full-wave bridge rectifier works with 4 diodes. Trace alternating conduction paths, calculate average & peak output with 12 V worked examples.",
+  "/blog/full-wave-bridge-rectifier-explained/": "12 V RMS gives a 10.80 V full-wave average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.",
   "/blog/power-supply-stages-explained/": "Follow the five stages of a linear AC to DC supply — transformation, rectification, smoothing, regulation, load — and see why the order matters.",
   "/blog/capacitor-ripple-explained/": "Estimate capacitor ripple with Vr(pp) ≈ I/(fr × C). Work through a 12 V bridge example and see how load, capacitance and frequency affect DC output.",
   "/blog/single-phase-vs-three-phase-rectifiers/": "Compare single-phase and three-phase rectifiers: diode count, average DC output and ripple frequency. See 2f vs 6f and the correct RMS input basis.",
@@ -411,5 +411,9 @@
   "/rectifier-ripple-calculator/": "Calculate peak-to-peak ripple voltage, RMS ripple, DC average and ripple factor (γ) for half-wave and full-wave capacitor-filtered rectifiers.",
   "/three-phase-rectifier-calculator/": "Calculate average DC voltage, peak voltage, native ripple percentage and diode PIV for 3-phase full-wave and half-wave rectifiers.",
   "/bleeder-resistor-calculator/": "Calculate safety bleeder resistor value (Ohms), discharge time to safe voltage (<50V), continuous power loss and recommended resistor wattage.",
-  "/diode-loss-calculator/": "Calculate diode forward conduction power loss, total bridge thermal dissipation, junction temperature rise and required heatsink thermal resistance."
+  "/diode-loss-calculator/": "Calculate diode forward conduction power loss, total bridge thermal dissipation, junction temperature rise and required heatsink thermal resistance.",
+  "/blog/diode-forward-voltage-drop/": "12 V RMS gives a 15.57 V bridge top with 0.7 V per diode (1.4 V pair loss); 0.5 V per diode gives 15.97 V. Learn why the fixed drop is only an assumption.",
+  "/blog/smoothing-capacitor-calculation/": "C ≈ I/(2fΔV): 0.1 A at 50 Hz with 1 V ripple needs about 1,000 µF; at 60 Hz about 833 µF. Worked examples, unit checks and limits.",
+  "/blog/linear-vs-switching-power-supplies/": "12 V to 5 V at 0.2 A loses about 1.41 W in a linear stage (about 41% efficient). Compare heat, dropout, ripple and noise at the same boundary.",
+  "/blog/choosing-ac-to-dc-power-supply/": "A 12 V, 2 A load needs 24 W continuous and 36 W at 3 A startup; an 80% derated 36 W supply gives 28.8 W. Match voltage, current and protection together."
 }
