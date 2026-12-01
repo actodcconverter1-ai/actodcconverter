@@ -4,7 +4,7 @@ slug: diode-forward-voltage-drop
 description: 'Understand per-diode versus bridge drop, current and temperature dependence, and the limitations of a fixed-drop rectifier estimate.'
 image: /images/blogs/diode-forward-voltage-drop.webp
 imageAlt: 'A bridge conducting path represented by two diode voltage drops before the capacitor top voltage'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [component-models, rectifier-basics]
 tags: [diodes, forward voltage, bridge losses]

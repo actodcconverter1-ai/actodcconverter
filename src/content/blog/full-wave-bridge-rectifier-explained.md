@@ -7,7 +7,7 @@ description: A full-wave bridge rectifier uses four diodes to turn both AC
 image: /images/blogs/full-wave-bridge-rectifier-explained.webp
 imageAlt: A signed sine waveform becoming positive full-wave pulses, with
   optional capacitor filtering shown as a separate stage
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 updatedDate: 2026-11-17
 categories:

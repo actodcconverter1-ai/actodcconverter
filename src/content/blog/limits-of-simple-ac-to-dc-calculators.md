@@ -4,7 +4,7 @@ slug: limits-of-simple-ac-to-dc-calculators
 description: 'Learn which questions a rectifier estimate can answer, what its assumptions omit, and when the calculation needs a fuller model.'
 image: /images/blogs/limits-of-simple-ac-to-dc-calculators.webp
 imageAlt: 'A simple rectifier model separated from source impedance, component dynamics, and regulator effects'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [calculator-guides]
 tags: [model assumptions, approximation, validation, rectifiers]

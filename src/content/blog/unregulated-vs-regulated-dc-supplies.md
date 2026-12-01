@@ -4,7 +4,7 @@ slug: unregulated-vs-regulated-dc-supplies
 description: 'Understand why a rectifier estimate is not a prediction of an adapter or regulated output.'
 image: /images/blogs/unregulated-vs-regulated-dc-supplies.webp
 imageAlt: 'Block diagram separating an unregulated rectifier reservoir from a downstream regulated output'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [power-supply-concepts, rectifier-basics]
 tags: [regulated DC, unregulated supply, dropout]

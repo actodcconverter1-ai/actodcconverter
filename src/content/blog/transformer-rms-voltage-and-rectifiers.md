@@ -4,7 +4,7 @@ slug: transformer-rms-voltage-and-rectifiers
 description: 'Interpret secondary RMS voltage, waveform peaks, and regulation before estimating rectifier output.'
 image: /images/blogs/transformer-rms-voltage-and-rectifiers.webp
 imageAlt: 'Conceptual sequence from transformer secondary RMS voltage to sine peak and rectifier output'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [rectifier-basics, component-behavior]
 tags: [transformer voltage, RMS, voltage regulation]

@@ -6,7 +6,7 @@ description: Separate charge-storage ripple from resistive voltage changes and
 image: /images/blogs/capacitor-esr-and-ripple-current.webp
 imageAlt: Equivalent capacitor and series resistance beside separate
   voltage-ripple and heating relationships
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - capacitor-filtering

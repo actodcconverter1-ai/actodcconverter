@@ -4,7 +4,7 @@ slug: power-supply-vs-battery-charger-and-led-driver
 description: 'Understand why a DC voltage supply, chemistry-specific battery charger, and constant-current LED driver need different control and protection.'
 image: /images/blogs/power-supply-vs-battery-charger-and-led-driver.webp
 imageAlt: 'Voltage supply, battery charger, and LED driver control objectives compared'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-05
 categories: [power-supply-concepts]
 tags: [battery charger, LED driver, constant voltage, constant current, AC-DC adapter]

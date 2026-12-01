@@ -5,18 +5,18 @@ import BridgeExample from '../components/BridgeExample.astro';
 import EducationOverview from '../components/EducationOverview.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import {posts} from '../lib/posts';
-import {webApplication,techArticle} from '../lib/structured-data';
+import {webApplication,techArticle,howTo} from '../lib/structured-data';
 import ShareLinks from '../components/ShareLinks.astro';
 import {homepageUpdated} from '../config/content-dates';
 import faqSchema from '../data/faqpage-schema.json';
 const guideTitle='AC to DC Converter: How It Works, Circuits & Formulas';
 const guideUpdated=homepageUpdated;
 const all = await posts();
-const schema=[webApplication('/','AC to DC converter calculator','Calculate rectifier output, capacitor ripple and conditional regulator-stage power.',['Basic diode-drop rectification','Current or resistance-load filtering','Conditional regulator-stage analysis']),techArticle('/',guideTitle,'How rectification, filtering and regulation convert AC into DC, with circuit diagrams and output calculations.',{dateModified:guideUpdated,about:{'@type':'Thing',name:'AC to DC conversion'}}),faqSchema];
+const schema=[webApplication('/','AC to DC converter calculator','Calculate rectifier output, capacitor ripple and conditional regulator-stage power.',['Basic diode-drop rectification','Current or resistance-load filtering','Conditional regulator-stage analysis']),techArticle('/',guideTitle,'How rectification, filtering and regulation convert AC into DC, with circuit diagrams and output calculations.',{dateModified:guideUpdated,about:{'@type':'Thing',name:'AC to DC conversion'}}),faqSchema,howTo('/','12 V AC to DC: a bridge example',['For 12 V RMS at 50 Hz, use a four-diode bridge with 0.7 V per diode, a 0.1 A constant-current load and 1,000 µF.','The bridge conducts through two diodes: Vtop ≈ 12√2 − 2 × 0.7, so the available crest is about 15.57 V.','With 100 Hz recharge and 0.001 F, ΔVpp ≈ I/(frC) = 1 V; the average is the crest minus half that ripple, about 15.07 V, with a valley of about 14.57 V.','This is filtered, unregulated DC, not a regulated 12 V output.'])];
 const preferred = ['ac-to-dc-formulas', 'ac-to-dc-calculator-worked-examples', 'full-wave-bridge-rectifier-explained', 'smoothing-capacitor-calculation', 'half-wave-vs-full-wave-rectifier', 'single-phase-vs-three-phase-rectifiers'];
 const articles = preferred.map(slug => all.find(entry => entry.data.slug === slug)).filter((entry): entry is NonNullable<typeof entry> => !!entry);
 ---
-<Base title={guideTitle} titleIsComplete schema={schema} description="Ideal full-wave Vdc ≈ 0.9 × Vrms; filtered bridge ≈ 1.414 × Vrms − 2Vf. Circuits, formulas and a worked 12 V example — use the free AC to DC calculator.">
+<Base title={guideTitle} titleIsComplete schema={schema} speakable={['#faq']} description="Ideal full-wave Vdc ≈ 0.9 × Vrms; filtered bridge ≈ 1.414 × Vrms − 2Vf. Circuits, formulas and a worked 12 V example — use the free AC to DC calculator.">
   <section class="hub-hero shell calculator-hero">
     <div>
       <p class="eyebrow">FREE CALCULATOR · CIRCUITS · FORMULAS · GUIDES</p>
@@ -30,7 +30,7 @@ const articles = preferred.map(slug => all.find(entry => entry.data.slug === slu
   </section>
   <div class="shell"><BridgeExample/></div>
   <EducationOverview/>
-  <section class="shell guide-publication"><p class="byline">Guide updated <time datetime={guideUpdated}>20 November 2026</time> · <a href="/editorial/" rel="author">AC to DC Converter editorial</a></p><ShareLinks path="/" title={guideTitle}/></section>
+  <section class="shell guide-publication"><p class="byline">Guide updated <time datetime={guideUpdated}>20 November 2026</time> · <a href="/authors/" rel="author">John Smith</a></p><ShareLinks path="/" title={guideTitle}/></section>
   <section class="shell hub-guides"><p class="eyebrow">GUIDES THAT ANSWER ONE QUESTION AT A TIME</p><div class="section-heading"><h2>AC to DC converter guides</h2><a href="/blog/">Browse every guide →</a></div><ArticleCards entries={articles}/></section>
 
 </Base>

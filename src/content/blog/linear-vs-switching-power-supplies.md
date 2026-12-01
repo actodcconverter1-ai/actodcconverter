@@ -4,7 +4,7 @@ slug: linear-vs-switching-power-supplies
 description: "Compare conventional linear and switching supplies by conversion stages, regulation, heat, ripple, efficiency, and the needs of the actual load."
 image: /images/blogs/linear-vs-switching-power-supplies.webp
 imageAlt: "Regulator-stage block diagram comparing linear loss with a supplied switching-efficiency example"
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-05
 categories: [power-supply-concepts]
 tags: [linear regulator, switching regulator, efficiency, dropout, power dissipation]

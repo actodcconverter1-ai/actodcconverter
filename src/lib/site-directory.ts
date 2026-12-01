@@ -14,6 +14,7 @@ export function siteDirectory(entries:CollectionEntry<'blog'>[]) {
    ['authors','Authors and editorial team','Who publishes the content and what review is claimed.'],
    ['editorial','Editorial standards','Sources, validation, assistance and correction policy.'],
    ['contact','Contact','Send a private question or reproducible correction.'],
+   ['faq','Frequently asked questions','Direct answers to the most common AC to DC converter questions.'],
    ['privacy','Privacy','How this website handles information.'],
    ['terms','Terms','Terms for using the educational tools.'],
    ['disclaimer','Disclaimer','Model scope and limitations.'],

@@ -31,7 +31,7 @@ test('guide and tool breadcrumbs have a section parent and canonical current ite
   assert.deepEqual(schema.itemListElement.map(item=>item.position),[1,2,3]);
   assert.ok(schema.itemListElement[2].item.endsWith(path));
  }
- assert.deepEqual(breadcrumbsForPath('/','Home'),[]);
+ assert.deepEqual(breadcrumbsForPath('/','Home'),[{label:'Home',href:'/'}]);
 });
 test('schema models factual free application and Article subtypes without ratings',()=>{
  const app=webApplication('/','AC to DC converter calculator','Defined models',['Rectifier','Filter']);

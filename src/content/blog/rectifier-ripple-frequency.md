@@ -6,7 +6,7 @@ description: Ripple repeats once per AC cycle in a half-wave rectifier and twice
 image: /images/blogs/rectifier-ripple-frequency.webp
 imageAlt: One input sine cycle aligned with one half-wave output pulse and two
   full-wave output pulses
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - rectifier-basics

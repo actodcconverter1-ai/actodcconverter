@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import {homepageFaqs as faqs} from '../config/homepage-faq';
+import faqSchema from '../data/faqpage-schema.json';
+import {canonical} from '../config/seo.config';
+const faqUrl = canonical('/faq/');
+const schema = [{...faqSchema, '@id': faqUrl + '#faq', url: faqUrl}];
+---
+<Base title="Frequently Asked Questions: AC to DC Converter Guide" titleIsComplete schema={schema} speakable={['#faq']} description="Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.">
+ <section class="shell page-intro">
+  <p class="eyebrow">FREQUENT QUESTIONS</p>
+  <h1>Frequently asked questions</h1>
+  <p>Direct answers to the most common AC to DC converter questions.</p>
+  <h2>AC to DC converter questions, answered directly</h2>
+  <section id="faq">{faqs.map(([q,a]) => <details class="hub-faq"><summary>{q}</summary><p>{a}</p></details>)}</section>
+  <p><a class="button" href="/ac-to-dc-calculator/">AC to DC converter calculator</a></p>
+ </section>
+</Base>

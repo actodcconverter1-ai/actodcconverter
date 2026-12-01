@@ -4,7 +4,7 @@ slug: why-ac-to-dc-output-voltage-varies
 description: 'Use controlled comparisons to distinguish arithmetic changes from effects outside a simplified rectifier model.'
 image: /images/blogs/why-ac-to-dc-output-voltage-varies.webp
 imageAlt: 'Cause-and-effect diagram connecting RMS input, diode drop, load current, frequency, and capacitance to rectifier output'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [power-supply-concepts, worked-examples]
 tags: [load variation, line variation, model sensitivity]

@@ -6,7 +6,7 @@ description: 'Convert sine-wave RMS voltage to peak or peak-to-peak voltage, and
 image: /images/blogs/ac-rms-to-peak-voltage-calculation.webp
 imageAlt: 'A sine wave with RMS, positive peak, negative peak, and peak-to-peak
   values labeled'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [ measurement-guides ]
 tags: [ RMS, peak voltage, sine waves, crest factor ]

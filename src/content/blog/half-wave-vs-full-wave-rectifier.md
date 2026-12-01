@@ -7,7 +7,7 @@ description: A half-wave rectifier uses one AC half-cycle; a full-wave rectifier
 image: /images/blogs/half-wave-vs-full-wave-rectifier.webp
 imageAlt: Half-wave output with alternate missing pulses beside full-wave output
   with both input half-cycles represented
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 updatedDate: 2026-11-19
 categories:

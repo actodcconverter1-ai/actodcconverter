@@ -7,7 +7,7 @@ description: A single-phase full-wave bridge produces two pulses per AC cycle; a
 image: /images/blogs/single-phase-vs-three-phase-rectifiers.webp
 imageAlt: Single-phase two-pulse and three-phase six-pulse rectifier outputs
   compared over two input cycles
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-05
 updatedDate: 2026-11-16
 categories:

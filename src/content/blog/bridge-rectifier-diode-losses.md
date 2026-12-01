@@ -6,7 +6,7 @@ description: Understand the useful 2Vf voltage model and why it does not replace
 image: /images/blogs/bridge-rectifier-diode-losses.webp
 imageAlt: Conceptual bridge conduction path showing two forward diode drops and
   a separate power-loss calculation
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - rectifier-basics

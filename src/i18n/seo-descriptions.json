@@ -6,7 +6,7 @@
   "/blog/limits-of-simple-ac-to-dc-calculators/": "Understand AC to DC calculator assumptions, the 20% ripple guardrail and circuit effects excluded from the filtered bridge model.",
   "/blog/transformer-rms-voltage-and-rectifiers/": "12 V RMS is a 16.97 V sine peak; 10% regulation makes the no-load peak 18.67 V. Learn why the secondary condition belongs in the rectifier calculation.",
   "/blog/why-ac-to-dc-output-voltage-varies/": "See how input voltage, diode drop, load, frequency and capacitance affect a filtered rectifier estimate and real circuit output.",
-  "/about/": "Learn about AC to DC Converter, its educational purpose, publishing standards, reference sources and software validation.",
+  "/about/": "Learn about AC to DC Converter, its educational purpose, publishing standards, reference sources and software validation, and how to report a correction.",
   "/hi/ac-to-dc-calculator/": "RMS इनपुट से DC आउटपुट का अनुमान लगाएँ। रेक्टिफायर, डायोड ड्रॉप, लोड और कैपेसिटर रिपल को उदाहरणों के साथ समझें।",
   "/hi/blog/ac-rms-to-peak-voltage-calculation/": "साइन तरंग के RMS वोल्टेज को पीक और पीक-टू-पीक में बदलें। सूत्र, इकाइयाँ और गणना के उदाहरण देखें।",
   "/hi/blog/ac-voltage-does-not-determine-dc-current/": "जानें कि केवल AC वोल्टेज से DC करंट क्यों नहीं निकलता। लोड, पावर रेटिंग और दक्षता की भूमिका समझें।",

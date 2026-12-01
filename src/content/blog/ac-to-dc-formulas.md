@@ -6,7 +6,7 @@ description: Choose the full-wave, half-wave or capacitor-filtered AC to DC
 image: /images/blogs/ac-to-dc-formulas.webp
 imageAlt: "Three model equations compared: full-wave average, half-wave average,
   and capacitor-filtered bridge estimate"
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 updatedDate: 2026-11-17
 categories:

@@ -4,7 +4,7 @@ slug: bridge-rectifier-at-50hz-and-60hz
 description: 'Compare charging intervals, ripple frequency, and simplified capacitor ripple while holding the other inputs constant.'
 image: /images/blogs/bridge-rectifier-at-50hz-and-60hz.webp
 imageAlt: '50 Hz and 60 Hz inputs compared with 100 Hz and 120 Hz bridge ripple repetition rates'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [worked-examples, rectifier-basics]
 tags: [50 Hz, 60 Hz, bridge rectifier, ripple frequency]

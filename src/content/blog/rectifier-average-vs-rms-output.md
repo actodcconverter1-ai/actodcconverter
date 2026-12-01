@@ -5,7 +5,7 @@ description: Compare average and total RMS output for ideal full-wave and
   half-wave rectifiers, keeping the DC component separate from RMS ripple.
 image: /images/blogs/rectifier-average-vs-rms-output.webp
 imageAlt: Ideal full-wave and half-wave outputs compared by average and total RMS values
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - measurement-guides

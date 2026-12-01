@@ -4,7 +4,7 @@ slug: smoothing-capacitor-calculation
 description: 'Derive a useful capacitance estimate without mistaking it for a complete component selection.'
 image: /images/blogs/smoothing-capacitor-calculation.webp
 imageAlt: 'Charge balance diagram connecting load current, discharge interval, capacitance, and ripple'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 updatedDate: 2026-11-13
 categories: [capacitor-filtering, worked-examples]

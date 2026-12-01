@@ -6,7 +6,7 @@ description: Follow AC input through conversion, rectification, filtering and
 image: /images/blogs/power-supply-stages-explained.webp
 imageAlt: Two AC to DC conversion paths showing the different positions of the
   isolation transformer
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-05
 categories:
   - power-supply-concepts

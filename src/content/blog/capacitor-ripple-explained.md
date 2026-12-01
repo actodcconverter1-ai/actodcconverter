@@ -6,7 +6,7 @@ description: Estimate capacitor ripple from load current, recharge frequency and
 image: /images/blogs/capacitor-ripple-explained.webp
 imageAlt: Capacitor top, valley, and approximate average labeled on a repeated
   linear discharge waveform
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - rectifier-basics

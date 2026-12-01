@@ -4,7 +4,7 @@ slug: ac-to-dc-calculator-worked-examples
 description: 'Follow complete numerical examples for filtered and ideal rectifier models, including a rejected high-ripple case.'
 image: /images/blogs/ac-to-dc-calculator-worked-examples.webp
 imageAlt: 'Worked 12 V RMS bridge example showing 15.5706 V top, 15.0706 V average, and 14.5706 V valley'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 updatedDate: 2026-11-13
 categories: [worked-examples, rectifier-basics]

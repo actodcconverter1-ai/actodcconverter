@@ -6,7 +6,7 @@ description: 'Separate output voltage estimates from load current, transformer
 image: /images/blogs/ac-voltage-does-not-determine-dc-current.webp
 imageAlt: 'Voltage and current shown as independent inputs to a rectifier power
   calculation'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [ rectifier-basics ]
 tags: [ DC current, transformer capacity, power, calculator scope ]

@@ -4,7 +4,7 @@ slug: measuring-rectifier-output-voltage
 description: 'Interpret DC average, ripple, peak, and RMS readings without confusing one measurement with another.'
 image: /images/blogs/measuring-rectifier-output-voltage.webp
 imageAlt: 'A rectifier output waveform with average, top, and valley levels identified'
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories: [measurement-guides]
 tags: [measurement, DC average, ripple, RMS]

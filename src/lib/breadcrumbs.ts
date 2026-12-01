@@ -2,8 +2,8 @@ import {canonical} from '../config/seo.config.ts';
 import {calculatorSpokes} from './topic-graph.ts';
 export interface BreadcrumbItem {label:string;href?:string;}
 export function breadcrumbsForPath(path:string,title:string):BreadcrumbItem[] {
-  if(path==='/')return [];
   const home:BreadcrumbItem={label:'Home',href:'/'};
+  if(path==='/')return [home];
   if(path==='/blog/')return [home,{label:'Guides'}];
   if(path.startsWith('/blog/')||path.startsWith('/category/'))return [home,{label:'Guides',href:'/blog/'},{label:title}];
   if(path==='/calculators/')return [home,{label:'Calculators'}];

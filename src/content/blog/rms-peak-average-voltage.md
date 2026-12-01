@@ -6,7 +6,7 @@ description: Compare sine-wave RMS, peak, peak-to-peak and average voltage, then
 image: /images/blogs/rms-peak-average-voltage.webp
 imageAlt: Sinusoidal input with positive peak, negative peak, RMS level, and
   zero signed average identified
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-03
 categories:
   - voltage-measurement

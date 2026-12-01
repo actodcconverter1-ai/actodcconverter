@@ -4,7 +4,7 @@ slug: choosing-ac-to-dc-power-supply
 description: "Match DC voltage, continuous and peak current, input range, derating, isolation, and protection to the actual requirements of your equipment."
 image: /images/blogs/choosing-ac-to-dc-power-supply.webp
 imageAlt: "Power supply selection checks linking load voltage, current, operating conditions, and protection"
-author: AC to DC Converter editorial
+author: John Smith
 pubDate: 2026-11-05
 updatedDate: 2026-11-18
 categories: [power-supply-concepts]
