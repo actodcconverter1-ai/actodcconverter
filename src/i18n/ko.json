@@ -3693,5 +3693,9 @@
   "AC to DC converter questions, answered directly": "AC에서 DC로 변환 질문, 직접 답변",
   "Direct answers to the most common AC to DC converter questions.": "가장 일반적인 AC에서 DC 변환기 질문에 대한 직접적인 답변.",
   "Frequently Asked Questions: AC to DC Converter Guide": "자주 묻는 질문: AC to DC Converter 가이드",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC에서 DC로 변환기 질문에 대한 직접적인 답변은 회복기, 리플, 필터링, 조절 및 출력 전압, 작업 된 12 V 다리 예와 함께."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC에서 DC로 변환기 질문에 대한 직접적인 답변은 회복기, 리플, 필터링, 조절 및 출력 전압, 작업 된 12 V 다리 예와 함께.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier : 전체 파도 작업 및 회로",
+  "Average Output Voltage vs RMS: Formulas & Example": "평균 출력 전압 vs RMS : 수식 & 예제",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "전체 다리 수정기: 12 V RMS는 10.80 V 평균, 16.97 V 피크 및 100 Hz 리플을 제공합니다. 4 디오드 다리 경로와 15.07 V 센트럴 추정치를 추적합니다.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "평균 출력 전압: 12 V RMS는 전체 파도 10.80 V와 반 파도 5.40 V를 제공하지만 총 RMS는 12 V 및 8.49 V입니다."
 }

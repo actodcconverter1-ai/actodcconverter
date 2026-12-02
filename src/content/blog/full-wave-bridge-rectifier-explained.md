@@ -16,8 +16,8 @@ tags:
   - bridge rectifier
   - full-wave
   - filtering
-seoTitle: "Full-Wave Bridge Rectifier: Working, Circuit & Formulas"
-metaDescription: "12 V RMS gives a 10.80 V full-wave average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate."
+seoTitle: "Full Bridge Rectifier: Full-Wave Working & Circuit"
+metaDescription: "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate."
 status: published
 ---
 

@@ -3692,5 +3692,9 @@
   "AC to DC converter questions, answered directly": "أسئلة حول محولات AC إلى DC مع إجابات مباشرة",
   "Direct answers to the most common AC to DC converter questions.": "الإجابات المباشرة على الأسئلة الأكثر شيوعا AC إلى DC التحويل.",
   "Frequently Asked Questions: AC to DC Converter Guide": "الأسئلة المتكررة: AC to DC Converter Guide",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "الإجابات المباشرة على أسئلة محول 12 AC إلى DC حول إصلاحات، ريبيل، تصفية، تنظيم وطاقة الخروج، مع نموذج جسر 12 V العمل."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "الإجابات المباشرة على أسئلة محول 12 AC إلى DC حول إصلاحات، ريبيل، تصفية، تنظيم وطاقة الخروج، مع نموذج جسر 12 V العمل.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "إصلاح الجسر الكامل: العمل والدوائر الموجة الكاملة",
+  "Average Output Voltage vs RMS: Formulas & Example": "متوسط الجهد الخروج مقابل RMS: الصيغ والمثال",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "جسر كامل: 12 RMS يقدم 10.80 في المتوسط، 16.97 في القمة و 100 هـ ـ ـ ـ ـ ـ ــ ـ ـ ـ ـ 4- مسارات الجسر اليدوي والمرحلة المصفوفة 15.07 في تقدير",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "متوسط الجهد الخروج: 12 فولت RMS يعطي موجة كاملة 10.80 فولت ونصف موجة 5.40 فولت - ومع ذلك، إجمالي RMS هو 12 فولت و 8.49 فولت."
 }

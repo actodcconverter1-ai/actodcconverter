@@ -3693,5 +3693,9 @@
   "AC to DC converter questions, answered directly": "AC-DC কনভার্টার প্রশ্ন, সরাসরি উত্তর",
   "Direct answers to the most common AC to DC converter questions.": "সাধারণ AC-DC কনভার্টার প্রশ্নগুলির সরাসরি উত্তর।",
   "Frequently Asked Questions: AC to DC Converter Guide": "প্রায়শই প্রশ্ন: AC-DC Converter গাইড",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC-DC রেক্টিভার, रिপেল, ফিল্টিং, নিয়ন্ত্রণ এবং উত্পাদন তাপের বিষয়ে সরাসরি উত্তর, একটি কাজ করা 12 V ব্রিজ উদাহরণ সঙ্গে।"
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC-DC রেক্টিভার, रिপেল, ফিল্টিং, নিয়ন্ত্রণ এবং উত্পাদন তাপের বিষয়ে সরাসরি উত্তর, একটি কাজ করা 12 V ব্রিজ উদাহরণ সঙ্গে।",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier: Full-Wave Working & Circuit (পূর্ণ জল কাজ এবং সার্কিট)",
+  "Average Output Voltage vs RMS: Formulas & Example": "RMS vs. মাত্রা উত্পাদন তাপ: ফর্মুল এবং উদাহরণ",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "পুনরায় পুনরায় সেতু রেক্টিভার: 12 RMS প্রদান 10.80 মধ্যম ভেতরে, 16.97 পাইক এবং 100 রিপলি রিপলি - পাশাপাশি 4-ডিয়োড ব্রিজ পথ এবং ফিল্টার 15.07 ভেতর অনুমান",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "মাত্রা উত্পাদন তাপ: 12 V RMS ফল ওয়াল 10.80 V এবং অমিল ওয়াল 5.40 V দেয় - তবে মোট RMS 12 V এবং 8.49 V।"
 }

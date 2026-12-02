@@ -3693,5 +3693,9 @@
   "AC to DC converter questions, answered directly": "AC から DC に変換する質問、直接回答",
   "Direct answers to the most common AC to DC converter questions.": "最も一般的なACからDC変換の質問に直接答える。",
   "Frequently Asked Questions: AC to DC Converter Guide": "よくある質問: AC to DC Converter Guide",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "直答 12 AC から DC に変換する問題は、修正器、リップル、フィルター、規制および出力電圧について、実行された 12 V ブリッジの例で。"
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "直答 12 AC から DC に変換する問題は、修正器、リップル、フィルター、規制および出力電圧について、実行された 12 V ブリッジの例で。",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "フルブリッジ修正器:フルウォーブワーク&サーキット",
+  "Average Output Voltage vs RMS: Formulas & Example": "平均出力電圧対RMS:公式&例",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "橋の修理: 12 RMS が与えられる 10.80 平均で、 16.97 ピーク& 100 レイプ・ラッキー / トラック・ザ・ 4ダイオード橋の道とフィルター 15.07 V 推定",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "平均出力電圧: 12 V RMS はフル波 10.80 V と半波 5.40 V を提供しますが、総 RMS は 12 V と 8.49 V です。"
 }

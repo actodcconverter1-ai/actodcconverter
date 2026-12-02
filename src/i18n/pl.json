@@ -3692,5 +3692,9 @@
   "AC to DC converter questions, answered directly": "Pytania o konwertery AC-DC z bezpośrednimi odpowiedziami",
   "Direct answers to the most common AC to DC converter questions.": "Odpowiedzi bezpośrednie na najczęstsze pytania konwerterów AC do DC.",
   "Frequently Asked Questions: AC to DC Converter Guide": "Często zadawane pytania: Przewodnik do konwersji AC do DC",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Bezpośrednie odpowiedzi na 12 pytań o konwertery AC-DC: prostowniki, tętnienia, filtrowanie, regulacja i napięcie wyjściowe, przykład mostka 12 V."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Bezpośrednie odpowiedzi na 12 pytań o konwertery AC-DC: prostowniki, tętnienia, filtrowanie, regulacja i napięcie wyjściowe, przykład mostka 12 V.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier: pełna fali pracy i obwodu",
+  "Average Output Voltage vs RMS: Formulas & Example": "Średnia napięcie wyjściowe vs RMS: formuły i przykłady",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "Pełny korektor mostu: 12 W RMS daje 10.80 w średnim, 16.97 W pięciu i 100 HZ Ripple - śledź 4-przewodowe ścieżki mostu i filtrowane 15.07 W szacunku.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "Średnia napięcie wyjściowe: 12 V RMS daje pełnej fali 10,80 V i półfali 5,40 V — jednak całkowita RMS wynosi 12 V i 8,49 V. Zobacz, dlaczego średnia i RMS różnią się."
 }

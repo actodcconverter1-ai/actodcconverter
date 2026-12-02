@@ -14,10 +14,8 @@ tags:
   - RMS output
   - ripple
   - waveform analysis
-seoTitle: "Average vs RMS Rectifier Voltage: Formulas & Example"
-metaDescription: "12 V RMS: full-wave averages 10.80 V, half-wave 5.40 V — yet total
-  RMS is 12 V and 8.49 V. See why average and RMS differ, with the ripple
-  factor."
+seoTitle: "Average Output Voltage vs RMS: Formulas & Example"
+metaDescription: "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ."
 status: published
 updatedDate: 2026-11-17
 ---

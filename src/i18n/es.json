@@ -3693,5 +3693,9 @@
   "AC to DC converter questions, answered directly": "Preguntas sobre conversión de CA a CC, respondidas directamente",
   "Direct answers to the most common AC to DC converter questions.": "Responder directamente a las preguntas de conversor AC a DC más comunes.",
   "Frequently Asked Questions: AC to DC Converter Guide": "Preguntas frecuentes: Guía de conversión AC a DC",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Respuestas directas a 12 preguntas sobre convertidores CA-CC: rectificadores, rizado, filtrado, regulación y tensión de salida, ejemplo de puente de 12 V."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Respuestas directas a 12 preguntas sobre convertidores CA-CC: rectificadores, rizado, filtrado, regulación y tensión de salida, ejemplo de puente de 12 V.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Rectificador de puente completo: trabajo y circuito de onda completa",
+  "Average Output Voltage vs RMS: Formulas & Example": "Voltaje de salida promedio vs RMS: fórmulas y ejemplos",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "Rectificador de puente completo: 12 V RMS da 10.80 V promedio, 16.97 V pico y 100 Hz ripple. rastrear los caminos de puente de 4 diodos y la estimación filtrada 15.07 V.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "Voluntad de salida media: 12 V RMS da volumen completo 10.80 V y medio volumen 5.40 V — sin embargo, el total de RMS es 12 V y 8.49 V. Ver por qué la media y RMS difieren."
 }

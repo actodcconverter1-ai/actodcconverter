@@ -3692,5 +3692,9 @@
   "AC to DC converter questions, answered directly": "AC към DC конвертор въпроси, отговори директно",
   "Direct answers to the most common AC to DC converter questions.": "Директни отговори на най-често задаваните въпроси за AC до DC конвертор.",
   "Frequently Asked Questions: AC to DC Converter Guide": "Често задавани въпроси: AC до DC Converter Guide",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Директни отговори на 12 въпроса за AC-DC преобразуватели: изправители, пулсации, филтриране, регулиране и изходно напрежение, пример за 12 V мост."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Директни отговори на 12 въпроса за AC-DC преобразуватели: изправители, пулсации, филтриране, регулиране и изходно напрежение, пример за 12 V мост.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier: пълно вълно работно и кръгово",
+  "Average Output Voltage vs RMS: Formulas & Example": "Средно напрежение на изхода vs RMS: Формули и примери",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "Пълният мост рецитиран: 12 V RMS дава 10.80 V средно, 16.97 V пик и 100 Hz рип. Следете 4-диодните мостови пътища и филтрираната стойност 15.07 V.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "Средно напрежение на изхода: 12 V RMS дава пълна вълна 10.80 V и полу вълна 5.40 V — но общата RMS е 12 V и 8.49 V. Вижте защо средната и RMS се различават."
 }

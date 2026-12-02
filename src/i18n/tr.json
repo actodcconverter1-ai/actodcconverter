@@ -3692,5 +3692,9 @@
   "AC to DC converter questions, answered directly": "AC to DC dönüştürücü soruları, doğrudan cevaplandı",
   "Direct answers to the most common AC to DC converter questions.": "En yaygın AC-DC dönüştürücü sorularına doğrudan cevaplar.",
   "Frequently Asked Questions: AC to DC Converter Guide": "Sıkça Sorulan Sorular: AC to DC Converter Guide",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC'ye DC dönüştürücü sorularına doğrudan cevaplar, düzeltme, ripple, filtreleme, düzenleme ve çıkış gerilimi ile çalışılmış bir 12 V köprü örneği."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "12 AC'ye DC dönüştürücü sorularına doğrudan cevaplar, düzeltme, ripple, filtreleme, düzenleme ve çıkış gerilimi ile çalışılmış bir 12 V köprü örneği.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier: Full-Wave Çalışma ve Çevre",
+  "Average Output Voltage vs RMS: Formulas & Example": "Ortalama çıkış voltajı vs RMS: Formül ve Örnek",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "Tam köprü düzeltme: 12 V RMS 10.80 V ortalaması, 16.97 V zirve ve 100 Hz ripple verir. 4 diod köprü yollarını ve filtrelenmiş 15.07 V tahmini izler.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "Ortalama çıkış gerilim: 12 V RMS tam dalga 10.80 V ve yarı dalga 5.40 V verir - ancak toplam RMS 12 V ve 8.49 V. Görüntülenme neden ortalama ve RMS farklılık gösterir."
 }

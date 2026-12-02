@@ -3693,5 +3693,9 @@
   "AC to DC converter questions, answered directly": "AC kepada DC Converter soalan, dijawab secara langsung",
   "Direct answers to the most common AC to DC converter questions.": "Jawapan langsung kepada soalan-soalan yang paling biasa AC ke DC converter.",
   "Frequently Asked Questions: AC to DC Converter Guide": "Soalan-soalan yang kerap ditanya: Panduan AC ke DC Converter",
-  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Jawapan langsung kepada 12 soalan penukar AC ke DC: penerus, riak, penapis, pengawalan dan voltan keluaran, dengan contoh jambatan 12 V."
+  "Direct answers to the 12 AC to DC converter questions on rectifiers, ripple, filtering, regulation and output voltage, with a worked 12 V bridge example.": "Jawapan langsung kepada 12 soalan penukar AC ke DC: penerus, riak, penapis, pengawalan dan voltan keluaran, dengan contoh jambatan 12 V.",
+  "Full Bridge Rectifier: Full-Wave Working & Circuit": "Full Bridge Rectifier: Kerja gelombang penuh & sirkuit",
+  "Average Output Voltage vs RMS: Formulas & Example": "Voltan output purata vs RMS: Formula & Contoh",
+  "Full bridge rectifier: 12 V RMS gives 10.80 V average, 16.97 V peak and 100 Hz ripple. Trace the 4-diode bridge paths and the filtered 15.07 V estimate.": "Jambatan Penuh : 12 RMS diberikan 10.80 dalam purata, 16.97 Pekan ke atas dan 100 HZ Ripple. mengikuti 4-Jalur diode dan laluan yang disemak 15.07 dalam anggaran.",
+  "Average output voltage: 12 V RMS gives full-wave 10.80 V and half-wave 5.40 V — yet total RMS is 12 V and 8.49 V. See why average and RMS differ.": "Voltan output purata: 12 V RMS memberikan gelombang penuh 10.80 V dan setengah gelombang 5.40 V — tetapi keseluruhan RMS adalah 12 V dan 8.49 V. Lihat mengapa rata-rata dan RMS berbeza."
 }
