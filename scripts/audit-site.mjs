@@ -49,6 +49,17 @@ if(activeSitemap){
  if(new Set(sitemapPaths).size!==sitemapPaths.length)errors.push('Duplicate sitemap URL');
  if(sitemapPaths.length!==expectedPaths.length||sitemapPaths.some(path=>!expectedPaths.includes(path)))errors.push('Sitemap does not exactly cover indexable public HTML pages');
  for(const pathname of sitemapPaths){try{await access(await targetFile(pathname));}catch{errors.push(`Sitemap missing page: ${pathname}`);}}
+ const langConfig=JSON.parse(await readFile('src/config/languages.json','utf8'));
+ const sitemapOrigin=new URL(editorial.domain).origin;
+ for(const block of sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)){
+  const loc=new URL(/<loc>([^<]+)<\/loc>/.exec(block[1])[1]).pathname;
+  const prefix=langConfig.languages.find(language=>language.prefix&&loc.startsWith(language.prefix+'/'))?.prefix??'';
+  const base=loc.slice(prefix.length);
+  const links=[...block[1].matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"\/>/g)];
+  const expected=new Map(langConfig.languages.map(language=>[language.code,sitemapOrigin+language.prefix+base]));expected.set('x-default',sitemapOrigin+base);
+  if(links.length!==expected.size)errors.push(`Sitemap hreflang incomplete for ${loc}`);
+  for(const [code,href] of expected)if(!links.some(link=>link[1]===code&&link[2]===href))errors.push(`Sitemap hreflang ${code} mismatch for ${loc}`);
+ }
 }
 else{try{await access(join(root,'sitemap.xml'));errors.push('Inactive review sitemap must not be published');}catch{/* No noindex URLs advertised in a sitemap. */}const robots=await readFile(join(root,'robots.txt'),'utf8');if(robots.includes('Sitemap:'))errors.push('Review robots must not advertise inactive sitemap');if(/^Disallow: \/$/m.test(robots))errors.push('Review pages must remain crawlable so noindex can be read');}
 for (const file of ['robots.txt', '_headers', '404.html']) { try { await access(join(root, file)); } catch { errors.push(`Missing ${file}`); } }

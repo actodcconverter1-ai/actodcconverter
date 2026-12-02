@@ -1,5 +1,6 @@
 import type {CollectionEntry} from 'astro:content';
 import {canonical} from '../config/seo.config.ts';
+import {languages} from './languages.ts';
 import {architectureUpdated,calculatorSpokes} from './topic-graph.ts';
 import indexing from '../config/indexing.json' with {type:'json'};
 import {homepageUpdated,calculatorUpdated,moneyPagesUpdated} from '../config/content-dates.ts';
@@ -22,5 +23,10 @@ export function sitemapEntries(entries:CollectionEntry<'blog'>[]):SitemapEntry[]
 }
 export function renderSitemap(entries:SitemapEntry[]):string {
   const escape=(value:string)=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-  return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${entries.map(entry=>`<url><loc>${escape(canonical(entry.path))}</loc>${entry.lastmod?`<lastmod>${entry.lastmod}</lastmod>`:''}<priority>${entry.priority.toFixed(1)}</priority></url>`).join('')}</urlset>`;
+  // Every sitemap entry is generated in all 18 locales by scripts/build-locales.mjs,
+  // so the sitemap itself must carry the same reciprocal hreflang cluster as the
+  // HTML head links; without these annotations the locale URLs in the sitemap
+  // have no declared alternate relationship (unlinked hreflang).
+  const alternates=(path:string)=>languages.map(language=>`<xhtml:link rel="alternate" hreflang="${language.code}" href="${escape(canonical(language.prefix+path))}"/>`).join('')+`<xhtml:link rel="alternate" hreflang="x-default" href="${escape(canonical(path))}"/>`;
+  return `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${entries.map(entry=>`<url><loc>${escape(canonical(entry.path))}</loc>${alternates(entry.path)}${entry.lastmod?`<lastmod>${entry.lastmod}</lastmod>`:''}<priority>${entry.priority.toFixed(1)}</priority></url>`).join('')}</urlset>`;
 }
