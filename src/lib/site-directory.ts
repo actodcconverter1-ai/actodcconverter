@@ -18,6 +18,7 @@ export function siteDirectory(entries:CollectionEntry<'blog'>[]) {
    ['privacy','Privacy','How this website handles information.'],
    ['terms','Terms','Terms for using the educational tools.'],
    ['disclaimer','Disclaimer','Model scope and limitations.'],
+   ['advertising-policy','Advertising policy','Current advertising status, AdSense disclosures and privacy practices.'],
    ['sitemap','HTML sitemap','Find every public section of the website.'],
    ['search','Site search','Search calculators, articles and information pages.'],
   ].map(([slug,title,description])=>({href:'/'+slug+'/',title,description})),

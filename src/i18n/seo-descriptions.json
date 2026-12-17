@@ -1,4 +1,8 @@
 {
+  "/es/advertising-policy/": "Estado publicitario, divulgación de AdSense, privacidad y enlaces oficiales de Google.",
+  "/fr/advertising-policy/": "Statut publicitaire, transparence AdSense, confidentialité et ressources officielles Google.",
+  "/it/advertising-policy/": "Stato degli annunci, trasparenza AdSense, privacy e risorse ufficiali di Google.",
+  "/bg/advertising-policy/": "Рекламен статус, AdSense, поверителност и официални ресурси на Google.",
   "/ac-to-dc-calculator/": "12 V RMS → about 15.07 V DC filtered (15.57 V peak, 1 V ripple). Estimate DC voltage, peak, ripple and diode drop — compare rectifier and capacitor models.",
   "/blog/bridge-rectifier-at-50hz-and-60hz/": "Compare bridge rectifiers at 50 Hz and 60 Hz. Calculate ripple frequency and its effect on the smoothing capacitor estimate.",
   "/blog/bridge-rectifier-diode-losses/": "Why does a bridge rectifier lose two diode drops? Trace the current path, estimate voltage loss and learn where the constant-Vf model stops being useful.",
