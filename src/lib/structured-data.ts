@@ -3,8 +3,8 @@ export function serializeJsonLd(value:unknown):string {
   return JSON.stringify(value).replaceAll('<','\\u003c');
 }
 export const editorialId=canonical('/editorial/')+'#organization';
-export const authorName='John Smith';
-export const authorId=canonical('/authors/')+'#john-smith';
+export const authorName='AC to DC Converter';
+export const authorId=canonical('/authors/')+'#publisher';
 export function webApplication(path:string,name:string,description:string,features:string[],fragment='calculator') {
   return {'@type':'WebApplication','@id':canonical(path)+'#application',name,description,url:canonical(path)+'#'+fragment,
     applicationCategory:'UtilitiesApplication',operatingSystem:'Any',browserRequirements:'JavaScript is required for new calculations.',

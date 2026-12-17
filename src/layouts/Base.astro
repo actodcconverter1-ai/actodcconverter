@@ -22,7 +22,7 @@ const crumbs=breadcrumbsForPath(Astro.url.pathname,breadcrumbTitle);
 const related=!pageNoindex&&isSpokeRoute(Astro.url.pathname)?relatedSpokes(Astro.url.pathname,buildSpokes(await posts())):[];
 const structured = {'@context':'https://schema.org','@graph':[
   {'@type':'Organization','@id':canonical('/editorial/')+'#organization',name:site.name+' editorial',url:canonical('/editorial/'),logo:canonical(site.logo),sameAs:['https://github.com/actodcconverter1-ai']},
-  {'@type':'Person','@id':authorId,name:authorName,url:canonical('/authors/')},
+  {'@type':'Organization','@id':authorId,name:authorName,url:canonical('/authors/')},
   {'@type':'WebSite','@id':canonical('/')+'#website',name:site.name,url:canonical('/'),publisher:{'@id':canonical('/editorial/')+'#organization'}},
   {'@type':'SiteNavigationElement','@id':canonical('/')+'#navigation',name:site.nav.map(link=>link.label),url:site.nav.map(link=>canonical(link.href)),isPartOf:{'@id':canonical('/')+'#website'}},
   {'@type':'WebPage','@id':url+'#webpage',name:title,description,url,isPartOf:{'@id':canonical('/')+'#website'},...(crumbs.length?{breadcrumb:{'@id':url+'#breadcrumbs'}}:{}),...(speakable?{speakable:{'@type':'SpeakableSpecification',cssSelector:speakable}}:{})},
